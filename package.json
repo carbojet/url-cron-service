@@ -1,0 +1,22 @@
+{
+  "name": "url-cron-service",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [
+    "microservice",
+    "url-cron-service",
+    "docker-compose"
+  ],
+  "dependencies": {
+    "ioredis": "^5.8.0",
+    "pg": "^8.16.3"
+  }
+}
